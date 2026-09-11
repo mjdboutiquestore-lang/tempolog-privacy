@@ -68,7 +68,7 @@
   </svg>
   <h1>Politique de confidentialité</h1>
   <p class="sub">TempoLog — suivi d'heures de travail</p>
-  <span class="date" id="date">Dernière mise à jour : 2 juin 2026</span>
+  <span class="date" id="date">Dernière mise à jour : 11 septembre 2026</span>
 </header>
 
 <div class="lang">
@@ -92,6 +92,7 @@
         <li>Type d'activité (présentiel, télétravail, formation, congé payé, RTT, maladie, jour férié, week-end, activité personnalisée)</li>
         <li>Société et lieu de travail si vous les renseignez</li>
         <li>Commentaires libres, modèles de semaine et activités personnalisées</li>
+        <li><strong>Les noms des personnes</strong> que vous créez si vous suivez les heures de plusieurs personnes (vous-même, des collègues, des salariés). Ces noms sont libres : rien ne vous oblige à saisir une identité réelle.</li>
         <li>Paramètres (cible horaire, langue, thème, pays pour les jours fériés)</li>
       </ul>
       <p>Ces données <strong>ne sont pas transmises</strong> à l'éditeur ni à un tiers. Elles sont stockées dans une base locale (SQLite/Room) isolée dans l'espace privé de l'application, chiffrée au repos par Android sur les appareils récents.</p>
@@ -104,7 +105,14 @@
         <li>un <strong>identifiant publicitaire</strong> de l'appareil ;</li>
         <li>des données techniques (type d'appareil, données approximatives liées à la diffusion des annonces).</li>
       </ul>
-      <p>Ces données sont traitées par Google conformément à sa propre politique : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un écran de consentement (<strong>Google UMP</strong>) vous est présenté avant toute diffusion d'annonces personnalisées. Vous pouvez à tout moment revoir vos choix dans <em>Paramètres → Confidentialité publicitaire</em> de l'application.</p>
+      <p>Ces données sont traitées par Google conformément à sa propre politique : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un écran de consentement (<strong>Google UMP</strong>) vous est présenté avant toute diffusion d'annonces personnalisées.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">🔁</span> Changer ou retirer votre consentement</h2>
+      <p>Si vous êtes dans l'Espace économique européen, au Royaume-Uni ou en Suisse, vous pouvez revenir sur votre choix à tout moment, sans désinstaller l'application :</p>
+      <p style="text-align:center"><strong>Paramètres → 🔒 Confidentialité publicitaire → Gérer mes préférences publicitaires</strong></p>
+      <p>Ce bouton rouvre le formulaire de consentement Google, où vous pouvez accepter ou refuser les annonces personnalisées. <strong>Refuser n'enlève aucune fonctionnalité</strong> : l'application reste gratuite et utilisable hors ligne. Le bouton n'apparaît que là où ce choix existe ; dans les régions où aucun consentement n'est requis, il est masqué.</p>
     </div>
 
     <div class="card">
@@ -114,6 +122,8 @@
         <li><strong>Sauvegarde automatique optionnelle</strong> : vous choisissez un dossier synchronisé (Google Drive, Dropbox, OneDrive…) où l'app réécrit une copie de vos données. Désactivée par défaut.</li>
         <li><strong>Exports manuels</strong> : historique exportable en PDF, CSV ou JSON vers l'emplacement de votre choix.</li>
       </ul>
+      <p>Un troisième cas ne dépend pas de l'application : la <strong>sauvegarde Android automatique</strong>. Si elle est activée sur votre téléphone, Android copie lui-même les données de l'app vers le compte Google de l'appareil. Vous la désactivez dans <em>Paramètres du téléphone → Système → Sauvegarde</em>.</p>
+      <p>Dans les trois cas, les fichiers produits vous appartiennent : ils sont écrits à l'endroit que vous désignez, et l'éditeur n'y a aucun accès.</p>
     </div>
 
     <div class="card">
@@ -123,6 +133,7 @@
         <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) : rappel quotidien de saisie, si activé.</li>
         <li><strong>Alarmes exactes</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>) : déclencher le rappel à l'heure choisie.</li>
         <li><strong>Démarrage de l'appareil</strong> (<code>RECEIVE_BOOT_COMPLETED</code>) : reprogrammer le rappel après un redémarrage.</li>
+        <li><strong>Exemption d'optimisation batterie</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>) : uniquement proposée, jamais imposée. Certaines surcouches (Xiaomi, Honor, Huawei…) suspendent les applications en veille et empêchent le rappel quotidien de se déclencher ; cette exemption permet de l'éviter. Refuser n'a aucune conséquence hormis un rappel parfois retardé.</li>
       </ul>
       <p>Aucune permission de localisation, contacts, fichiers personnels, caméra ou microphone n'est demandée.</p>
     </div>
@@ -132,14 +143,19 @@
       <ul>
         <li><strong>Consulter / modifier</strong> : toutes vos données sont visibles et éditables dans l'application.</li>
         <li><strong>Exporter</strong> : Paramètres → Sauvegarde (JSON / CSV / PDF).</li>
-        <li><strong>Supprimer</strong> : désinstaller l'application efface la base locale.</li>
-        <li><strong>Publicité</strong> : gérer ou retirer votre consentement via Paramètres → Confidentialité publicitaire.</li>
+        <li><strong>Supprimer</strong> : désinstaller l'application efface la base locale. Pensez aussi à supprimer les sauvegardes que vous auriez créées dans un dossier cloud.</li>
+        <li><strong>Publicité</strong> : gérer ou retirer votre consentement via Paramètres → Confidentialité publicitaire (voir plus haut).</li>
       </ul>
     </div>
 
     <div class="card">
       <h2><span class="ic">🧒</span> Enfants</h2>
-      <p>L'application n'est pas destinée aux enfants de moins de 13 ans et ne collecte aucune donnée visant à identifier un mineur. <span class="pill">La date en haut reflète la dernière version</span></p>
+      <p>L'application n'est pas destinée aux enfants de moins de 13 ans et ne collecte aucune donnée visant à identifier un mineur.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">📝</span> Modifications</h2>
+      <p>Cette politique peut être mise à jour. <span class="pill">La date en haut reflète la dernière version</span></p>
     </div>
 
     <div class="card contact">
@@ -156,12 +172,19 @@
 
     <div class="card">
       <h2><span class="ic">📋</span> Data stored locally</h2>
-      <p>TempoLog stores only on your device: start/end times, break durations, activity types, company and work location (if provided), free-text comments, week templates, custom activities, and app settings. This data is <strong>not sent</strong> to the developer or any third party. It lives in a local SQLite (Room) database inside the app's private sandbox, encrypted at rest on recent Android devices.</p>
+      <p>TempoLog stores only on your device: start/end times, break durations, activity types, company and work location (if provided), free-text comments, week templates, custom activities, app settings, and <strong>the names of the people</strong> you create if you track hours for more than one person (yourself, colleagues, employees) — those names are free text, nothing requires a real identity. This data is <strong>not sent</strong> to the developer or any third party. It lives in a local SQLite (Room) database inside the app's private sandbox, encrypted at rest on recent Android devices.</p>
     </div>
 
     <div class="card">
       <h2><span class="ic">📢</span> Ads (Google AdMob)</h2>
-      <p>The app is free and funded by ads provided by <strong>Google AdMob</strong>. To serve ads, the AdMob SDK may collect and process an <strong>advertising identifier</strong> and technical data (device type, approximate ad-delivery data). This is handled by Google under its own policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. In the EEA, UK and Switzerland, a consent screen (<strong>Google UMP</strong>) is shown before any personalized ads. You can review your ad choices anytime in <em>Settings → Ad privacy</em>.</p>
+      <p>The app is free and funded by ads provided by <strong>Google AdMob</strong>. To serve ads, the AdMob SDK may collect and process an <strong>advertising identifier</strong> and technical data (device type, approximate ad-delivery data). This is handled by Google under its own policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. In the EEA, UK and Switzerland, a consent screen (<strong>Google UMP</strong>) is shown before any personalized ads.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">🔁</span> Changing or withdrawing your consent</h2>
+      <p>If you are in the EEA, the UK or Switzerland, you can change your mind at any time, without uninstalling the app:</p>
+      <p style="text-align:center"><strong>Settings → 🔒 Ad privacy → Manage my ad preferences</strong></p>
+      <p>This reopens the Google consent form, where you can accept or refuse personalized ads. <strong>Refusing removes no feature</strong>: the app stays free and works offline. The button only appears where that choice exists; in regions where no consent is required, it is hidden.</p>
     </div>
 
     <div class="card">
@@ -171,6 +194,8 @@
         <li><strong>Optional automatic backup</strong>: pick a synced folder (Google Drive, Dropbox, OneDrive…) where the app rewrites a copy of your data. Disabled by default.</li>
         <li><strong>Manual exports</strong>: export your history to PDF, CSV or JSON to a location you choose.</li>
       </ul>
+      <p>A third case does not depend on the app: <strong>Android automatic backup</strong>. If enabled on your phone, Android itself copies the app's data to the device's Google account. You can turn it off in <em>Phone settings → System → Backup</em>.</p>
+      <p>In all three cases the resulting files are yours: they are written where you choose, and the developer has no access to them.</p>
     </div>
 
     <div class="card">
@@ -180,18 +205,24 @@
         <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): optional daily reminder.</li>
         <li><strong>Exact alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>): fire the reminder at the chosen time.</li>
         <li><strong>Boot completed</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): reschedule the reminder after a restart.</li>
+        <li><strong>Battery optimisation exemption</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): offered, never imposed. Some manufacturer skins (Xiaomi, Honor, Huawei…) suspend sleeping apps and stop the daily reminder from firing; this exemption avoids that. Declining has no consequence other than an occasionally late reminder.</li>
       </ul>
       <p>No location, contacts, files, camera or microphone permission is requested.</p>
     </div>
 
     <div class="card">
       <h2><span class="ic">⚖️</span> Your rights</h2>
-      <p>View/edit your data in the app; export it from Settings → Backup; delete it by uninstalling (also remove any cloud backup you created); manage ad consent in Settings → Ad privacy.</p>
+      <p>View/edit your data in the app; export it from Settings → Backup; delete it by uninstalling (also remove any cloud backup you created); manage or withdraw ad consent in Settings → Ad privacy (see above).</p>
     </div>
 
     <div class="card">
       <h2><span class="ic">🧒</span> Children</h2>
       <p>The app is not directed at children under 13 and does not collect data that would identify a minor.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="ic">📝</span> Changes</h2>
+      <p>This policy may be updated. <span class="pill">The date at the top reflects the latest version</span></p>
     </div>
 
     <div class="card contact">
@@ -211,7 +242,7 @@
     document.getElementById('btn-fr').classList.toggle('active', l==='fr');
     document.getElementById('btn-en').classList.toggle('active', l==='en');
     document.getElementById('date').textContent =
-      (l==='fr') ? "Dernière mise à jour : 2 juin 2026" : "Last updated: June 2, 2026";
+      (l==='fr') ? "Dernière mise à jour : 11 septembre 2026" : "Last updated: September 11, 2026";
   }
 </script>
 </body>
