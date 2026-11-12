@@ -68,7 +68,7 @@
   </svg>
   <h1>Politique de confidentialité</h1>
   <p class="sub">TempoLog — suivi d'heures de travail</p>
-  <span class="date" id="date">Dernière mise à jour : 11 septembre 2026</span>
+  <span class="date" id="date">Dernière mise à jour : 11 novembre 2026</span>
 </header>
 
 <div class="lang">
@@ -131,7 +131,7 @@
       <ul>
         <li><strong>Internet / réseau</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) : uniquement pour charger les publicités AdMob.</li>
         <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) : rappel quotidien de saisie, si activé.</li>
-        <li><strong>Alarmes exactes</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>) : déclencher le rappel à l'heure choisie.</li>
+        <li><strong>Alarmes exactes</strong> (<code>SCHEDULE_EXACT_ALARM</code>) : déclencher le rappel à l'heure choisie. Sur Android 14 et plus, c'est vous qui l'accordez depuis l'application ; sans elle, le rappel part quand même, avec un retard possible.</li>
         <li><strong>Démarrage de l'appareil</strong> (<code>RECEIVE_BOOT_COMPLETED</code>) : reprogrammer le rappel après un redémarrage.</li>
         <li><strong>Exemption d'optimisation batterie</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>) : uniquement proposée, jamais imposée. Certaines surcouches (Xiaomi, Honor, Huawei…) suspendent les applications en veille et empêchent le rappel quotidien de se déclencher ; cette exemption permet de l'éviter. Refuser n'a aucune conséquence hormis un rappel parfois retardé.</li>
       </ul>
@@ -203,7 +203,7 @@
       <ul>
         <li><strong>Internet / network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): only to load AdMob ads.</li>
         <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): optional daily reminder.</li>
-        <li><strong>Exact alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>): fire the reminder at the chosen time.</li>
+        <li><strong>Exact alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>): fire the reminder at the chosen time. On Android 14 and later you grant it yourself from the app; without it the reminder still fires, possibly late.</li>
         <li><strong>Boot completed</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): reschedule the reminder after a restart.</li>
         <li><strong>Battery optimisation exemption</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): offered, never imposed. Some manufacturer skins (Xiaomi, Honor, Huawei…) suspend sleeping apps and stop the daily reminder from firing; this exemption avoids that. Declining has no consequence other than an occasionally late reminder.</li>
       </ul>
@@ -242,7 +242,7 @@
     document.getElementById('btn-fr').classList.toggle('active', l==='fr');
     document.getElementById('btn-en').classList.toggle('active', l==='en');
     document.getElementById('date').textContent =
-      (l==='fr') ? "Dernière mise à jour : 11 septembre 2026" : "Last updated: September 11, 2026";
+      (l==='fr') ? "Dernière mise à jour : 11 novembre 2026" : "Last updated: November 11, 2026";
   }
 </script>
 </body>
